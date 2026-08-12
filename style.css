@@ -1,0 +1,384 @@
+/* Main CSS Sheet for all */
+
+@import url("https://fonts.googleapis.com/css2?family=Ancizar+Serif:ital,wght@0,300..900;1,300..900&family=Bebas+Neue&family=Bitcount+Single:wght@100..900&family=Bree+Serif&family=Chango&family=Comic+Relief:wght@400;700&family=Handlee&family=Oswald:wght@200..700&family=Playwrite+NZ+Basic:wght@100..400&family=Roboto+Slab:wght@100..900&family=Sansation:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap");
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 10px;
+  background: linear-gradient(to right, rgb(106, 86, 255), rgb(249, 249, 255));
+}
+
+.container {
+  width: 100%;
+  height: 100%;
+  margin: 0 auto;
+  padding: 0;
+}
+
+.nav-menu {
+  width: 100%;
+  height: 100px;
+  position: sticky;
+  top: 0;
+  padding-top: 10px;
+}
+
+.nav-menu ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #ffffff;
+  width: 635px;
+  border-radius: 20px;
+  box-shadow:
+    inset 0 0 10px rgba(0, 0, 0, 0.1),
+    0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.nav-menu ul li a:hover {
+  background-color: rgb(0, 0, 0, 0.2);
+  margin: 0;
+  border-radius: 20px;
+}
+
+.nav-menu li {
+  float: left;
+}
+
+.nav-menu li a {
+  display: block;
+  color: rgb(0, 0, 0);
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+h1 {
+  text-align: center;
+  padding: 0 10px 0 10px;
+  margin: 0;
+  font-size: 40px;
+  font-family: "Ancizar Serif", serif;
+}
+
+#bio {
+  text-align: center;
+  font-size: 15px;
+  font-weight: bolder;
+}
+
+.image-container {
+  display: flex;
+  justify-content: space-around;
+}
+
+img {
+  border-radius: 10px;
+  border: solid 1px black;
+}
+
+#image1 {
+  animation-name: fadein;
+  animation-duration: 1s;
+}
+
+@keyframes fadein {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+#image2 {
+  animation-name: fadein1;
+  animation-duration: 2s;
+}
+
+@keyframes fadein1 {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+#image3 {
+  animation-name: fadein2;
+  animation-duration: 3s;
+}
+
+@keyframes fadein2 {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+hr {
+  border: none;
+  height: 1px;
+  background-color: #000;
+  border-radius: 50px;
+}
+
+#introduction {
+  font-size: 45px;
+  font-family: "bebas neue", sans-serif;
+  letter-spacing: 10px;
+}
+
+.introduction {
+  font-size: 20px;
+  width: 50%;
+  background-color: black;
+  color: white;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+span {
+  font-size: 30px;
+  color: black;
+  font-family: "bebas neue", sans-serif;
+  background-color: rgb(255, 255, 4);
+  padding-left: 5px;
+  padding-right: 5px;
+}
+
+.primary-goal {
+  font-size: 15px;
+  width: 50%;
+  background-color: black;
+  color: white;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.goals1 {
+  list-style-type: lower-roman;
+  background-color: black;
+  color: white;
+  width: 30%;
+  padding-left: 25px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  border-radius: 10px;
+}
+
+#Testing {
+  text-align: end;
+  font-size: 45px;
+  font-family: "bebas neue", sans-serif;
+  letter-spacing: 10px;
+}
+
+#Text-box {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.Testings {
+  font-size: 20px;
+  width: 50%;
+  background-color: black;
+  color: white;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+#Procedure {
+  font-size: 45px;
+  font-family: "bebas neue", sans-serif;
+  letter-spacing: 10px;
+}
+
+.procedure {
+  font-size: 20px;
+  width: 50%;
+  background-color: black;
+  color: white;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+ol {
+  width: 50%;
+  background-color: black;
+  color: white;
+  padding: 10px;
+  border-radius: 10px;
+  padding-left: 25px;
+}
+
+table,
+th,
+td,
+tr {
+  border: 1px solid black;
+  border-collapse: collapse;
+  padding-bottom: 10px;
+  padding-top: 10px;
+  height: 50px;
+}
+.table-row {
+  text-align: center;
+}
+
+.table-title {
+  text-align: center;
+  font-size: 45px;
+  font-family: "bebas neue", sans-serif;
+}
+
+.table-header {
+  text-align: center;
+  font-size: 20px;
+}
+
+.table-row {
+  font-size: 15px;
+}
+
+.table-chart {
+  width: 70%;
+  position: relative;
+  left: 15%;
+}
+
+/* Responsive Design */
+
+@media screen and (orientation: portrait) and (max-width: 768px) {
+  body {
+    width: 100%;
+    height: auto;
+  }
+
+  .container {
+    width: 100%;
+    height: auto;
+    margin: 0;
+    padding: 0;
+  }
+
+  .nav-menu {
+    width: 100%;
+    position: sticky;
+    top: 0;
+    padding-top: 70px;
+  }
+
+  .nav-menu ul {
+    width: 300px;
+    height: auto;
+  }
+
+  .nav-menu li a {
+    font-size: 10px;
+    padding-bottom: 25px;
+    height: 0;
+    width: auto;
+  }
+
+  h1 {
+    font-size: 25px;
+  }
+
+  #bio {
+    font-size: 10px;
+    width: 300px;
+  }
+
+  .image-container {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+  }
+
+  img {
+    margin-bottom: 5px;
+    margin-left: 25px;
+    width: 250px;
+    height: 150px;
+    object-fit: cover;
+  }
+
+  hr {
+    width: 90%;
+  }
+
+  #introduction {
+    width: 100%;
+    height: auto;
+    font-size: 30px;
+  }
+
+  .introduction {
+    width: 100% auto;
+    height: auto;
+    font-size: 12px;
+  }
+
+  span {
+    font-size: 12px;
+  }
+
+  .primary-goal {
+    font-size: 12px;
+    width: 100% auto;
+  }
+
+  .goals1 {
+    font-size: 12px;
+    width: 100% auto;
+  }
+
+  #Testing {
+    font-size: 25px;
+    text-align: start;
+  }
+
+  .Testings {
+    width: 90% auto;
+    font-size: 12px;
+    position: relative;
+    right: 130px;
+  }
+
+  #Procedure {
+    font-size: 25px;
+  }
+
+  .procedure {
+    font-size: 12px;
+  }
+
+  ol {
+    font-size: 12px;
+  }
+
+  table,
+  tr,
+  td,
+  th {
+    width: 100% auto;
+    height: auto;
+  }
+
+  .table-chart {
+    position: relative;
+    left: 0;
+  }
+}
